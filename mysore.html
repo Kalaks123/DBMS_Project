@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mysore Palace</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#ececec;
+}
+
+header{
+    background:#0b7bb5;
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.place-card{
+    width:500px;
+    margin:40px auto;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    text-align:center;
+}
+
+.place-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.place-content{
+    padding:30px;
+}
+
+.place-content p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+button{
+    background:#0b7bb5;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#095d88;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    Mysore Palace
+</header>
+
+<div class="place-card">
+
+    <!-- Local Image -->
+    <img src="mysore.jpg" alt="Mysore Palace">
+
+    <div class="place-content">
+
+        <p>Welcome To Mysore Palace.</p>
+
+        <a href="booking.php?place=Mysore Palace">
+            <button>Book Now</button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

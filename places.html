@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tourism Places</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f1f5f9;
+}
+
+h1{
+    text-align:center;
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    letter-spacing:2px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.content{
+    padding:18px;
+}
+
+.content h2{
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+.content p{
+    color:#555;
+    line-height:1.5;
+    margin-bottom:15px;
+}
+
+.buttons{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:10px 15px;
+    text-decoration:none;
+    color:white;
+    border-radius:8px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.visit{
+    background:#2563eb;
+}
+
+.hotels{
+    background:#2563eb;
+}
+
+.guides{
+    background:#2563eb;
+}
+
+.btn:hover{
+    opacity:0.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Popular Tourist Places in India</h1>
+
+<div class="container">
+
+    <!-- Mysore Palace -->
+    <div class="card">
+        <img src="mysore.jpg" alt="">
+        <div class="content">
+            <h2>Mysore Palace</h2>
+            <p>Beautiful royal palace in Karnataka famous for lighting and architecture.</p>
+
+            <div class="buttons">
+                <a href="#" class="btn visit">Visit</a>
+                <a href="#" class="btn hotels">Hotels</a>
+                <a href="#" class="btn guides">Guides</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Taj Mahal -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523" alt="">
+        <div class="content">
+            <h2>Taj Mahal</h2>
+            <p>World-famous symbol of love located in Agra and one of the Seven Wonders.</p>
+
+            <div class="buttons">
+                <a href="#" class="btn visit">Visit</a>
+                <a href="#" class="btn hotels">Hotels</a>
+                <a href="#" class="btn guides">Guides</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Goa Beach -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86" alt="">
+        <div class="content">
+            <h2>Goa Beach</h2>
+            <p>Popular tourist place known for beaches, nightlife and water sports.</p>
+
+            <div class="buttons">
+                <a href="#" class="btn visit">Visit</a>
+                <a href="#" class="btn hotels">Hotels</a>
+                <a href="#" class="btn guides">Guides</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hampi -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1627894483216-2138af692e32" alt="">
+        <div class="content">
+            <h2>Hampi</h2>
+            <p>Historic UNESCO heritage site with temples and ancient ruins.</p>
+
+            <div class="buttons">
+                <a href="#" class="btn visit">Visit</a>
+                <a href="#" class="btn hotels">Hotels</a>
+                <a href="#" class="btn guides">Guides</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Munnar -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e" alt="">
+        <div class="content">
+            <h2>Munnar</h2>
+            <p>Beautiful hill station in Kerala famous for tea gardens and cool climate.</p>
+
+            <div class="buttons">
+                <a href="#" class="btn visit">Visit</a>
+                <a href="#" class="btn hotels">Hotels</a>
+                <a href="#" class="btn guides">Guides</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ooty -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1589136777351-fdc9c9cab193" alt="">
+        <div class="content">
+            <h2>Ooty</h2>
+            <p>Popular hill station in Tamil Nadu known for lakes and greenery.</p>
+
+            <div class="buttons">
+                <a href="#" class="btn visit">Visit</a>
+                <a href="#" class="btn hotels">Hotels</a>
+                <a href="#" class="btn guides">Guides</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Jaipur -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245" alt="">
+        <div class="content">
+            <h2>Jaipur</h2>
+            <p>The Pink City famous for forts, palaces and shopping streets.</p>
+
+            <div class="buttons">
+                <a href="#" class="btn visit">Visit</a>
+                <a href="#" class="btn hotels">Hotels</a>
+                <a href="#" class="btn guides">Guides</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kerala -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944" alt="">
+        <div class="content">
+            <h2>Kerala Backwaters</h2>
+            <p>Peaceful backwaters and houseboats surrounded by greenery.</p>
+
+            <div class="buttons">
+                <a href="#" class="btn visit">Visit</a>
+                <a href="#" class="btn hotels">Hotels</a>
+                <a href="#" class="btn guides">Guides</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tourist Reviews</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eef3f8;
+}
+
+/* Header */
+
+.header{
+    background:linear-gradient(135deg,#0077ff,#00c6ff);
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:38px;
+    font-weight:bold;
+    letter-spacing:1px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* Main Container */
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:40px 0;
+}
+
+/* Review Form */
+
+.review-form{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    margin-bottom:40px;
+}
+
+.review-form h2{
+    color:#0077ff;
+    margin-bottom:20px;
+    text-align:center;
+    font-size:30px;
+}
+
+/* Inputs */
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:15px;
+    margin-top:15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    outline:none;
+    border-color:#0077ff;
+    box-shadow:0 0 8px rgba(0,119,255,0.3);
+}
+
+/* Button */
+
+button{
+    width:100%;
+    background:#0077ff;
+    color:white;
+    border:none;
+    padding:15px;
+    margin-top:20px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#005ad1;
+    transform:scale(1.02);
+}
+
+/* Review Cards */
+
+.reviews{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#0077ff;
+    margin-bottom:10px;
+}
+
+.stars{
+    color:gold;
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.review-text{
+    color:#444;
+    line-height:1.7;
+    font-size:15px;
+}
+
+/* User Icon */
+
+.user{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.user img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    🌟 Tourist Reviews
+</div>
+
+<div class="container">
+
+    <!-- Review Form -->
+
+    <div class="review-form">
+
+        <h2>Write Your Review</h2>
+
+        <input type="text" placeholder="Enter Your Name">
+
+        <textarea rows="5" placeholder="Share your travel experience..."></textarea>
+
+        <select>
+            <option>⭐ Select Rating</option>
+            <option>⭐</option>
+            <option>⭐⭐</option>
+            <option>⭐⭐⭐</option>
+            <option>⭐⭐⭐⭐</option>
+            <option>⭐⭐⭐⭐⭐</option>
+        </select>
+
+        <button onclick="submitReview()">
+            Submit Review
+        </button>
+
+    </div>
+
+    <!-- Review Cards -->
+
+    <div class="reviews">
+
+        <!-- Review 1 -->
+
+        <div class="card">
+
+            <div class="user">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg">
+
+                <div>
+                    <h3>Ravi Kumar</h3>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+
+            <div class="review-text">
+                Excellent hotel service and very clean rooms. 
+                The guide was very professional and friendly.
+            </div>
+
+        </div>
+
+        <!-- Review 2 -->
+
+        <div class="card">
+
+            <div class="user">
+                <img src="https://randomuser.me/api/portraits/women/45.jpg">
+
+                <div>
+                    <h3>Priya Sharma</h3>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+
+            <div class="review-text">
+                Amazing travel experience in Goa. 
+                Beautiful beaches and excellent hospitality.
+            </div>
+
+        </div>
+
+        <!-- Review 3 -->
+
+        <div class="card">
+
+            <div class="user">
+                <img src="https://randomuser.me/api/portraits/men/50.jpg">
+
+                <div>
+                    <h3>Arjun Singh</h3>
+                    <div class="stars">⭐⭐⭐⭐</div>
+                </div>
+            </div>
+
+            <div class="review-text">
+                The Hampi tour guide explained history very clearly. 
+                Great experience overall.
+            </div>
+
+        </div>
+
+        <!-- Review 4 -->
+
+        <div class="card">
+
+            <div class="user">
+                <img src="https://randomuser.me/api/portraits/women/68.jpg">
+
+                <div>
+                    <h3>Meera Joshi</h3>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+
+            <div class="review-text">
+                Munnar tea gardens were peaceful and beautiful. 
+                Highly recommended for nature lovers.
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function submitReview(){
+    alert("Review Submitted Successfully!");
+}
+
+</script>
+
+</body>
+</html>
